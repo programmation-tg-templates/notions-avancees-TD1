@@ -2,7 +2,7 @@
 
 ## Consignes
 
-Écris une fonction fléchée qui :
+Écrivez une fonction fléchée qui :
 
 1. reçoit en argument un tableau de nombres
 2. parcourt ce tableau du début à la fin
